@@ -26,6 +26,10 @@ Nädal 1: A= Merily B= Egely C= Kristina D= Simo
 Nädal 2: A= Egely B= Kristina C= Simo D= Merily  
 Nädal 3: A= Kristina B= Simo C= Merily D= Egely  
 Nädal 4: A= Simo B= Merily C= Egely D= Kristina  
+Nädal 5: A= Merily B= Egely C= Kristina D= Simo  
+Nädal 6: A= Egely B= Kristina C= Simo D= Merily  
+Nädal 7: A= Kristina B= Simo C= Merily D= Egely  
+Nädal 8: A= Simo B= Merily C= Egely D= Kristina  
 
 **(*Grupi ettekande valmistamine/kokkupanek sh individuaalsete kokkuvõtete lisamine esitlusse Roll:D*)** 
 
@@ -33,5 +37,5 @@ ALLKIRJAD:
 1. Kokkuleppega nõus (Egely)  
 2. Kokkuleppega nõus (Kristina)
 3. Kokkuleppega nõus (Simo)  
-4. Kokkuleppega nõus (Merily)
+4. Kokkuleppega nõus (Merily)  
 KUUPÄEV: 18.11.2026
