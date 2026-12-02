@@ -1,6 +1,6 @@
 # Week 3 - SQL agregatsioon
 
-### Nädal 3 äriküsimus:
+### Nädal 4 äriküsimus:
 -  Kristi Tamm (CEO) vajab juhatuse koosolekuks koondnumbreid. Anna koordineerib: iga domeen (müük, kliendid, inventuur, turundus) peab andma oma koondandmed. Seekord ei piisa lihtsast SELECT-ist — vaja on GROUP BY, HAVING ja CTE-dega ehitatud ärianalüüse.
 
 ### Mida õppisime:
