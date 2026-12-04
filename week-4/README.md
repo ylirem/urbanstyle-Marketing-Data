@@ -32,4 +32,14 @@ ROLL C -  Inventuuristatistika
 | meeste_riided | Vintage tweed kampsun             | 374.54 	     | 1      |
 | naiste_riided | Boheemlaslik linane pullover      | 351.33 	     | 1      |
   
-ROLL D -  
+ROLL D -  Uurisin turunduskampaaniate ROI:
+- Pood 65,4% käibest ostud, 835.15€ kliendi kohta
+- Online 34,6% käibest ostud, 590.12€ kliendi kohta
+- Mitme turunduskanaliga ostud on 75% kogukäibest.
+- Mitme turundukanaliga on seotud 7615 tellimust ja 2103 klienti.
+- Kõige suurema käibe kuu oli nii poes kui onlines detsember 2024.
+- Onlines olid tulemuslikumad kuud veel juuni ja juuli 2024 ning poes august 2024.
+- Keskmine tellimuse summa oli kõige suurem Instagrami kanalis 313,80€ ja talle järgnesid email ning Google_organic.
+- Tellimuste arv ühe kanali kohta oli kõige suurem Google_organic ja Direct turunduskanalis.
+- Turunduskampaaniate kulud puuduvad, seega ei saa tulemuslikkuse kohta järeldust teha.  
+
