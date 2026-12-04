@@ -10,7 +10,15 @@ Rollid oli jaotatud vastavalt teamcharter.md välja toodud rotatsioonile.
 
 Mida leidsime:
 
-ROLL A -  
+ROLL A -  müügi ja kliendiandmete ühendamine:
+- Kliente kokku, kes on sooritanud ostu – 2551
+- Ostusid kokku - 9130
+- Müügid linnade kaupa: Tallinn 38,4%, Tartu 20% ja Pärnu 14,3%.
+- Lojaalsusprogrammi klientide müügid: pole klient 40,9%, bronze tase 16,2%, silver tase 22,6% ja gold tase 20,4%.
+- Üle keskmise ostudega kliente on 29,9%.
+- Ettevõtte käive sõltub suuresti väikeste ostusummadega tehingutest.
+- Suur kasvupotentsiaal on ostjates, kes pole kliendiks registreerinud ja madala taseme klientide tõstmine kõrgemale tasemele.
+
 ROLL B -  
 ROLL C -  
 ROLL D -  Müügikanalite efektiivsuse analüüs  
