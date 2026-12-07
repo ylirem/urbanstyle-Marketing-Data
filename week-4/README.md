@@ -22,7 +22,7 @@ Leitud anomaaliad, mille olemus tuleks välja selgitada, ning toimetada vastaval
 - Peale andmete ametliku lõppu (2025-02) leidub müügiandmetes 32 müüki, koguväärtusega: 8865.94€; soovitus oleks kas kustutada või parandada müügi kuupäevad.
 
 Soovitan Kristil edastada juhatusele järgneva sõnumi:
-Müügi trend on kergelt positiivne, aga hüplik. Selle ühtlustamiseks soovitan fokuseerida turundus suve ja jõulude vahelistele aegadele.   
+- Müügi trend on kergelt positiivne, aga hüplik. Selle ühtlustamiseks soovitan fokuseerida turundus suve ja jõulude vahelistele aegadele.   
 
 ROLL B -  
 ROLL C -  Inventuuristatistika 
