@@ -24,7 +24,7 @@ ROLL B -  "Kadunud klientide" tuvastamine
 - Kliente, kes pole ühtegi ostu teinud: 599
 - Kliente, kes on ostnud: 2551
 - Kliente, kes on registreerinud, aga pole kunagi ostnud leidus kõikides linnades. Kõige rohkem oli neid Tallinnas, Tartus ja Pärnus, vastavalt 231, 133 ja 70, mis moodusta 72% kõigist neist klientidest.
-- Attud kliendid on nimekirja tekkinud kogu Urbanstyle tegutsemise jooksul. Esimene selline klient registreerus juba 2020 aasta jaanuaris ja viimane registreeris end, andmete lõppemise ajal ehk 2025 veebruari lõpus.
+- Attud kliendid on nimekirja tekkinud kogu Urbanstyle tegutsemise jooksul. Esimene selline klient registreerus juba 2020 aasta jaanuaris ja viimane registreeris end, andmete lõppemise ajal ehk 2025 veebruari lõpus.  
 ROLL C -  
 ROLL D -  Müügikanalite efektiivsuse analüüs  
 - Ülesanne: Mitme tabeli JOIN: millised müügikanalid toovad enim müüke ja millised kliendid kasutavad milliseid kanaleid? Koosta müügikanalite analüüs Annale.
