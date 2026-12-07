@@ -19,12 +19,12 @@ ROLL A -  müügi ja kliendiandmete ühendamine:
 - Ettevõtte käive sõltub suuresti väikeste ostusummadega tehingutest.
 - Suur kasvupotentsiaal on ostjates, kes pole kliendiks registreerinud ja madala taseme klientide tõstmine kõrgemale tasemele.
 
-ROLL B -  "Kadunud klientide" tuvastamine
+ROLL B -  "Kadunud klientide" tuvastamine:
 - Kliente kokku: 3150 (koos potensiaalsete duplikaatidega)
 - Kliente, kes pole ühtegi ostu teinud: 599
 - Kliente, kes on ostnud: 2551
 - Kliente, kes on registreerinud, aga pole kunagi ostnud leidus kõikides linnades. Kõige rohkem oli neid Tallinnas, Tartus ja Pärnus, vastavalt 231, 133 ja 70, mis moodusta 72% kõigist neist klientidest.
-- Attud kliendid on nimekirja tekkinud kogu Urbanstyle tegutsemise jooksul. Esimene selline klient registreerus juba 2020 aasta jaanuaris ja viimane registreeris end, andmete lõppemise ajal ehk 2025 veebruari lõpus.
+- Antud kliendid on nimekirja tekkinud kogu Urbanstyle tegutsemise jooksul. Esimene selline klient registreerus juba 2020 aasta jaanuaris ja viimane registreeris end, andmete lõppemise ajal ehk 2025 veebruari lõpus.
 
 ROLL C -
 
