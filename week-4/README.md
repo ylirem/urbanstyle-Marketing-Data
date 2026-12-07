@@ -11,13 +11,16 @@ Rollid oli jaotatud vastavalt teamcharter.md välja toodud rotatsioonile.
 Mida leidsime:
 
 ROLL A -  Müügi koondandmed   
+
 Müügi andmete analüüsi põhi punktid:
 - Parim kuu: 2024 detsember, käibega: 170 623.28€
 - Halvim kuu: 2023 jaanuar, käibega: 79 735.03€
 - Suurima käibega kategooria: jalanõud, käive: 774 034.75€
 - Suurima müüdud ühikute arvuga kategooria: meeste riided - 4121 ühikut
+
 Leitud anomaaliad, mille olemus tuleks välja selgitada, ning toimetada vastavalt:  
 - Peale andmete ametliku lõppu (2025-02) leidub müügiandmetes 32 müüki, koguväärtusega: 8865.94€; soovitus oleks kas kustutada või parandada müügi kuupäevad.
+
 Soovitan Kristil edastada juhatusele järgneva sõnumi:
 Müügi trend on kergelt positiivne, aga hüplik. Selle ühtlustamiseks soovitan fokuseerida turundus suve ja jõulude vahelistele aegadele.   
 
